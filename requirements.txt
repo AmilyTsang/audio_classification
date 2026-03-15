@@ -1,0 +1,9 @@
+torch
+torchvision
+torchaudio
+numpy
+matplotlib
+Pillow
+librosa
+scipy
+opencv-python

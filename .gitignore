@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+*.log
+runs/
+
+# Checkpoints / models
+*.pth
+*.pt
+models/
+
+# Data (keep only if needed)
+wav_data/train/
+wav_data/val/
+wav_data/mel_image/
+
+# Jupyter
+.ipynb_checkpoints/
+
